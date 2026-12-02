@@ -1,1 +1,1 @@
-iletişim sayfası
+iletişim: arda@ornek.com
